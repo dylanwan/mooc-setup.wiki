@@ -20,5 +20,6 @@ sudo rm -rf /spark/spark-1.6.0-bin-hadoop2.6/metastore_db/*.lck
 ```
 
 (3) Deal with csv files
+
 Use the [spark-csv](http://spark-packages.org/package/databricks/spark-csv) from databricks
 
