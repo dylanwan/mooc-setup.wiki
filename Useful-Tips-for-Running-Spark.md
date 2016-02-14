@@ -1,5 +1,7 @@
 
-Metastore location
+
+
+1. Metastore location
 ```
 /spark/spark-1.6.0-bin-hadoop2.6/metastore_db
 ```
@@ -10,4 +12,9 @@ Another instance of Derby may have already booted the database /spark/spark-1.6.
 You can kill it using this command:
 ```
 sudo rm -rf /spark/spark-1.6.0-bin-hadoop2.6/metastore_db/*.lck
+```
+
+2. Run Spark script:
+```
+:load <path to file>
 ```
