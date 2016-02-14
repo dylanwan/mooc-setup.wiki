@@ -1,7 +1,7 @@
 
 
 
-1. Metastore location
+\1. Metastore location
 ```
 /spark/spark-1.6.0-bin-hadoop2.6/metastore_db
 ```
@@ -14,7 +14,7 @@ You can kill it using this command:
 sudo rm -rf /spark/spark-1.6.0-bin-hadoop2.6/metastore_db/*.lck
 ```
 
-2. Run Spark script:
+\2. Run Spark script:
 ```
 :load <path to file>
 ```
